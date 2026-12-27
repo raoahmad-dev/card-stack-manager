@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Card Manager</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <div class="form-container">
+      <form>
+        <i class="fa-solid fa-circle-xmark"></i>
+        <h2>New Call</h2>
+        <div class="image-input">
+          <label for="image">image url</label> <br />
+          <input
+            type="text"
+            placeholder="https://example.com/photo.jpg"
+            id="image"
+            required
+            autocomplete="off"
+          />
+        </div>
+        <div class="full-name">
+          <label for="name">Full name</label>
+          <input
+            type="text"
+            placeholder="Enter full name"
+            id="name"
+            required
+            autocomplete="off"
+          />
+        </div>
+        <div class="home-town">
+          <label for="home">home town</label>
+          <input
+            type="text"
+            placeholder="Enter home town"
+            id="home"
+            required
+            autocomplete="off"
+          />
+        </div>
+        <div class="purpose">
+          <label for="purpose">purpose</label>
+          <input
+            type="text"
+            placeholder="e.g.. Quick appointment note"
+            id="purpose"
+            required
+            autocomplete="off"
+          />
+        </div>
+
+        <label for="category">category</label>
+        <div class="category">
+          <br />
+          <div class="emergency">
+            <input
+              type="radio"
+              id="emergency"
+              value="emergency"
+              name="select-option"
+              required
+            />
+            <p>Emergency</p>
+          </div>
+          <div class="important">
+            <input
+              type="radio"
+              id="important"
+              value="important"
+              name="select-option"
+              required
+            />
+            <p>important</p>
+          </div>
+          <div class="urgent">
+            <input
+              type="radio"
+              id="urgent"
+              value="urgent"
+              name="select-option"
+              required
+            />
+            <p>urgent</p>
+          </div>
+          <div class="no-rush">
+            <input
+              type="radio"
+              id="no-rush"
+              value="no rush"
+              name="select-option"
+              required
+            />
+            <p>no rush</p>
+          </div>
+        </div>
+        <div class="add-note--btn">
+          <input type="submit" value="Create Note" />
+        </div>
+      </form>
+    </div>
+
+    <div class="main flex">
+      <div class="buttons column-flex">
+        <div class="plus" title="Add Note"><i class="fa-solid fa-plus"></i></div>
+        <div class="up-arrow" title="Move Upwards">
+          <i class="fa-solid fa-arrow-up"></i>
+        </div>
+        <div class="down-arrow" title="Move Downwards">
+          <i class="fa-solid fa-arrow-down"></i>
+        </div>
+      </div>
+      <div class="cards">
+      </div>
+      <div class="colors-filter column-flex">
+        <h2>Filter Cards</h2>
+        <div class="color-1" title="emergency"></div>
+        <div class="color-2" title="important"></div>
+        <div class="color-3" title="urgent"></div>
+        <div class="color-4" title="no rush"></div>
+      </div>
+    </div>
+
+    <div class="filter-cards"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
